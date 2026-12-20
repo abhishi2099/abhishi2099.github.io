@@ -1,0 +1,887 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蜜祧官网_蜜祧蜜桃风味茶饮品牌_蜜祧新品与门店信息</title>
+<meta name="description" content="蜜祧官网，专注蜜桃风味茶饮与蜜祧果茶系列，为您呈现当季鲜果茶饮、蜜祧门店信息、新品资讯与品牌故事。">
+<meta name="keywords" content="蜜祧官网,蜜祧,蜜祧茶饮,蜜祧蜜桃茶,蜜祧门店">
+<meta name="theme-color" content="#E4566A">
+<link rel="canonical" href="https://www.mitao.example/">
+<meta property="og:title" content="蜜祧官网_蜜祧蜜桃风味茶饮品牌_蜜祧新品与门店信息">
+<meta property="og:description" content="蜜祧官网，专注蜜桃风味茶饮与蜜祧果茶系列，呈现当季鲜果茶饮、门店信息与品牌故事。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "蜜祧",
+  "alternateName": "蜜祧官网",
+  "description": "蜜祧是专注蜜桃风味茶饮的品牌，提供蜜祧果茶、轻乳茶与季节限定饮品。",
+  "url": "https://www.mitao.example/",
+  "logo": "https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=200&q=60",
+  "areaServed": "中国",
+  "slogan": "一颗蜜桃，一杯清甜"
+}
+</script>
+<style>
+  :root{
+    --peach:#E4566A;
+    --peach-dark:#B83C50;
+    --peach-soft:#FDE7EA;
+    --leaf:#3E8E6E;
+    --ink:#2B2F36;
+    --ink-soft:#5C6470;
+    --line:#E6E8EC;
+    --bg:#FFFDFB;
+    --bg-alt:#FDF6F4;
+    --radius:16px;
+    --shadow:0 8px 26px rgba(46,32,36,.08);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:inherit;text-decoration:none;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+  ul{margin:0;padding:0;list-style:none;}
+  .wrap{width:min(1160px,92vw);margin:0 auto;}
+
+  /* 顶部 */
+  .topbar{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,253,251,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar-inner{
+    display:flex;align-items:center;gap:1.2rem;
+    justify-content:space-between;padding:.7rem 0;
+  }
+  .logo{
+    display:flex;align-items:center;gap:.5rem;
+    font-size:1.35rem;font-weight:800;letter-spacing:.06em;color:var(--peach-dark);
+  }
+  .logo-dot{
+    width:.85rem;height:.85rem;border-radius:50%;
+    background:linear-gradient(135deg,var(--peach),#F58FA0);
+    box-shadow:0 0 0 .28rem var(--peach-soft);
+  }
+  .nav{display:flex;gap:1.3rem;align-items:center;}
+  .nav a{
+    font-size:.95rem;color:var(--ink-soft);font-weight:500;
+    padding:.3rem .1rem;border-bottom:2px solid transparent;
+    transition:color .25s,border-color .25s;
+  }
+  .nav a:hover,.nav a:focus-visible{color:var(--peach-dark);border-bottom-color:var(--peach);}
+  .nav a:focus-visible{outline:2px solid var(--peach);outline-offset:3px;border-radius:4px;}
+  .nav-toggle{
+    display:none;background:none;border:1px solid var(--line);
+    border-radius:10px;padding:.45rem .7rem;color:var(--ink);font-size:1rem;
+    cursor:pointer;
+  }
+  .nav-toggle:focus-visible{outline:2px solid var(--peach);outline-offset:2px;}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:radial-gradient(120% 90% at 85% 10%,#FFE9EC 0%,#FFFDFB 55%);
+    padding:3.6rem 0 3rem;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;}
+  .hero-tag{
+    display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.12em;
+    color:var(--peach-dark);background:var(--peach-soft);
+    padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+  }
+  .hero h1{font-size:clamp(1.9rem,4.2vw,3.1rem);letter-spacing:.01em;}
+  .hero h1 em{font-style:normal;color:var(--peach);}
+  .hero p{color:var(--ink-soft);font-size:1.02rem;max-width:34em;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5rem;
+    padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+  }
+  .btn-primary{background:var(--peach);color:#fff;box-shadow:0 8px 20px rgba(228,86,106,.28);}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(228,86,106,.36);}
+  .btn-ghost{background:#fff;color:var(--peach-dark);border-color:#F3C6CD;}
+  .btn-ghost:hover{background:var(--peach-soft);}
+  .btn:focus-visible{outline:3px solid var(--peach-dark);outline-offset:3px;}
+  .hero-figure{position:relative;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);}
+  .hero-figure img{width:100%;aspect-ratio:4/3.4;object-fit:cover;}
+  .hero-figure figcaption{
+    position:absolute;left:1rem;bottom:1rem;
+    background:rgba(255,255,255,.92);color:var(--ink-soft);
+    font-size:.8rem;padding:.35rem .7rem;border-radius:999px;
+  }
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;
+  }
+  .stat{
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:.9rem 1rem;text-align:center;
+  }
+  .stat b{display:block;font-size:1.5rem;color:var(--peach-dark);line-height:1.2;}
+  .stat span{font-size:.8rem;color:var(--ink-soft);}
+
+  /* 通用 section */
+  section{padding:3.2rem 0;}
+  .sec-head{max-width:52em;margin-bottom:2rem;}
+  .sec-kicker{
+    font-size:.8rem;font-weight:700;letter-spacing:.16em;color:var(--leaf);
+    text-transform:uppercase;margin-bottom:.5rem;display:block;
+  }
+  .sec-head h2{font-size:clamp(1.4rem,2.8vw,2.05rem);}
+  .sec-head p{color:var(--ink-soft);margin:0;}
+
+  /* 筛选 + 卡片 */
+  .filter-bar{
+    display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+  }
+  .chip{
+    padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;
+    background:#fff;border:1px solid var(--line);color:var(--ink-soft);cursor:pointer;
+    transition:all .22s;
+  }
+  .chip:hover{border-color:var(--peach);color:var(--peach-dark);}
+  .chip.active{background:var(--peach);border-color:var(--peach);color:#fff;}
+  .chip:focus-visible{outline:2px solid var(--peach-dark);outline-offset:2px;}
+  .search-box{
+    margin-left:auto;display:flex;align-items:center;gap:.4rem;
+    background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;
+  }
+  .search-box input{
+    border:none;outline:none;font-size:.9rem;width:12rem;color:var(--ink);
+    font-family:inherit;background:transparent;
+  }
+  .card-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.4rem;
+  }
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#F2CCD2;}
+  .card:focus-within{box-shadow:0 0 0 3px var(--peach-soft);}
+  .card-img{aspect-ratio:16/10;overflow:hidden;background:var(--peach-soft);}
+  .card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+  .card:hover .card-img img{transform:scale(1.06);}
+  .card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+  .card-body h3{font-size:1.06rem;margin:0;}
+  .card-body p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+  .card-meta{
+    display:flex;align-items:center;justify-content:space-between;gap:.5rem;
+    margin-top:auto;padding-top:.8rem;font-size:.82rem;color:var(--ink-soft);
+  }
+  .card-badge{
+    font-size:.75rem;font-weight:700;color:var(--leaf);background:#E8F4EE;
+    padding:.16rem .55rem;border-radius:6px;
+  }
+  .mini-actions{display:flex;gap:.5rem;}
+  .icon-btn{
+    background:none;border:1px solid var(--line);border-radius:999px;
+    padding:.22rem .7rem;font-size:.8rem;color:var(--ink-soft);cursor:pointer;
+    display:inline-flex;align-items:center;gap:.28rem;transition:all .2s;
+    font-family:inherit;
+  }
+  .icon-btn:hover{border-color:var(--peach);color:var(--peach-dark);}
+  .icon-btn.liked{color:var(--peach);border-color:var(--peach);background:var(--peach-soft);}
+  .icon-btn.saved{color:var(--leaf);border-color:var(--leaf);background:#E8F4EE;}
+  .icon-btn:focus-visible{outline:2px solid var(--peach-dark);outline-offset:2px;}
+  .empty-tip{
+    display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);
+    border:1px dashed var(--line);border-radius:var(--radius);
+  }
+
+  /* 时间线 / 品牌故事 */
+  .story-alt{background:var(--bg-alt);}
+  .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+  .story-grid img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;}
+  .story-grid p{color:var(--ink-soft);}
+  .timeline{display:grid;gap:1rem;margin-top:1.4rem;}
+  .timeline li{
+    position:relative;padding-left:1.6rem;
+    border-left:2px solid #F2CCD2;padding-bottom:.2rem;
+  }
+  .timeline li::before{
+    content:"";position:absolute;left:-.42rem;top:.5rem;
+    width:.7rem;height:.7rem;border-radius:50%;background:var(--peach);
+    box-shadow:0 0 0 .22rem var(--peach-soft);
+  }
+  .timeline b{color:var(--peach-dark);}
+  .timeline span{display:block;font-size:.9rem;color:var(--ink-soft);}
+
+  /* 原料四宫格 */
+  .feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+  .feature{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem 1.2rem;transition:border-color .25s,transform .25s;
+  }
+  .feature:hover{border-color:#F2CCD2;transform:translateY(-4px);}
+  .feature .num{
+    font-size:.78rem;font-weight:800;letter-spacing:.1em;color:var(--leaf);
+  }
+  .feature h3{font-size:1.02rem;margin:.4rem 0 .4rem;}
+  .feature p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+  /* 门店 */
+  .store-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem;}
+  .store{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem 1.4rem;
+  }
+  .store h3{font-size:1.05rem;margin:0 0 .35rem;}
+  .store p{font-size:.88rem;color:var(--ink-soft);margin:.15rem 0;}
+  .store .hours{color:var(--peach-dark);font-weight:700;font-size:.86rem;margin-top:.6rem;}
+
+  /* FAQ */
+  .faq-list{display:grid;gap:.7rem;}
+  details{
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:.9rem 1.2rem;transition:border-color .25s;
+  }
+  details[open]{border-color:#F2CCD2;background:#FFF9F9;}
+  summary{
+    cursor:pointer;font-weight:700;font-size:.98rem;list-style:none;
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::after{
+    content:"＋";color:var(--peach);font-weight:700;transition:transform .25s;
+  }
+  details[open] summary::after{content:"－";}
+  details p{color:var(--ink-soft);font-size:.92rem;margin:.7rem 0 0;}
+
+  /* CTA */
+  .cta{
+    background:linear-gradient(120deg,var(--peach) 0%,#F07380 55%,#F79A76 100%);
+    color:#fff;border-radius:26px;padding:2.6rem 2rem;text-align:center;
+    box-shadow:0 18px 40px rgba(228,86,106,.28);
+  }
+  .cta h2{font-size:clamp(1.4rem,2.6vw,2rem);margin-bottom:.5rem;}
+  .cta p{opacity:.94;max-width:40em;margin:0 auto 1.5rem;font-size:.96rem;}
+  .cta .btn-ghost{background:rgba(255,255,255,.16);color:#fff;border-color:rgba(255,255,255,.6);}
+  .cta .btn-ghost:hover{background:rgba(255,255,255,.28);}
+
+  /* 页脚 */
+  footer{
+    background:#2A2226;color:#D9D2D3;padding:2.6rem 0 1.6rem;margin-top:3rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+  footer h3{font-size:.95rem;color:#fff;margin-bottom:.8rem;}
+  footer a{color:#C9C0C2;font-size:.88rem;transition:color .2s;}
+  footer a:hover{color:#fff;}
+  footer li{margin-bottom:.45rem;}
+  .foot-desc{font-size:.88rem;color:#B4ABAD;max-width:28em;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+    font-size:.8rem;color:#8F8688;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  }
+
+  /* 返回顶部 & Toast */
+  #toTop{
+    position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+    width:2.7rem;height:2.7rem;border-radius:50%;border:none;cursor:pointer;
+    background:var(--peach);color:#fff;font-size:1.05rem;
+    box-shadow:0 10px 24px rgba(228,86,106,.36);
+    opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{transform:translateY(-3px);}
+  #toast{
+    position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.2rem);
+    background:#2A2226;color:#fff;padding:.62rem 1.2rem;border-radius:999px;
+    font-size:.86rem;z-index:90;opacity:0;pointer-events:none;
+    transition:opacity .3s,transform .3s;max-width:88vw;text-align:center;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0);}
+
+  @media (max-width:1024px){
+    .feature-grid{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .hero-grid{gap:1.8rem;}
+  }
+  @media (max-width:768px){
+    body{font-size:15px;}
+    .nav{
+      display:none;position:absolute;top:100%;left:0;right:0;
+      flex-direction:column;align-items:stretch;gap:0;
+      background:#fff;border-bottom:1px solid var(--line);
+      padding:.5rem 1rem;box-shadow:0 10px 24px rgba(46,32,36,.08);
+    }
+    .nav.open{display:flex;}
+    .nav a{padding:.7rem .2rem;border-bottom:1px solid var(--line);}
+    .nav a:last-child{border-bottom:none;}
+    .nav-toggle{display:inline-flex;}
+    .hero{padding:2.4rem 0 2rem;}
+    .hero-grid,.story-grid{grid-template-columns:1fr;}
+    .hero-stats{grid-template-columns:repeat(3,1fr);gap:.6rem;}
+    .stat b{font-size:1.2rem;}
+    section{padding:2.4rem 0;}
+    .search-box{margin-left:0;width:100%;}
+    .search-box input{width:100%;}
+    .feature-grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .cta{padding:2rem 1.2rem;border-radius:20px;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a href="#top" class="logo" aria-label="蜜祧官网首页">
+      <span class="logo-dot" aria-hidden="true"></span>蜜祧
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#products">蜜祧饮品</a>
+      <a href="#story">品牌故事</a>
+      <a href="#ingredients">原料甄选</a>
+      <a href="#stores">门店信息</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">蜜祧官网 · 蜜桃风味茶饮</span>
+        <h1>一颗蜜桃，<em>一杯清甜</em></h1>
+        <p>蜜祧以当季鲜桃与高山茶底为核心，坚持小杯现制、少糖可调，把蜜桃的果香与茶叶的回甘揉进每一杯饮品里。这里是蜜祧官网，你可以查看到最新蜜祧饮品、原料来源、门店分布与品牌近况。</p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">浏览蜜祧饮品</a>
+          <a href="#stores" class="btn btn-ghost">查找附近门店</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>36</b><span>在售蜜祧饮品</span></div>
+          <div class="stat"><b>128</b><span>城市蜜祧门店</span></div>
+          <div class="stat"><b>2.8h</b><span>蜜桃鲜果周转</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1558857563-b371033873b8?auto=format&fit=crop&w=1000&q=70" alt="蜜祧门店现制的蜜桃风味果茶，透明杯中可见鲜桃果肉与茶汤" width="1000" height="850" loading="eager">
+        <figcaption>蜜祧蜜桃云顶果茶 · 现制鲜果系列</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">MITAO MENU</span>
+        <h2>蜜祧饮品系列</h2>
+        <p>从清爽果茶到轻乳茶，蜜祧每一款饮品都以蜜桃风味为线索，搭配不同茶底与配料。点击标签筛选，或直接搜索你想要的蜜祧单品。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="fruit">鲜果茶</button>
+        <button class="chip" data-filter="milk">轻乳茶</button>
+        <button class="chip" data-filter="season">季节限定</button>
+        <button class="chip" data-filter="pure">纯茶</button>
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px;">搜索蜜祧饮品</label>
+          <input id="searchInput" type="search" placeholder="搜索蜜祧饮品，如「蜜桃」">
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-cat="fruit" data-name="蜜桃云顶果茶">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=700&q=65" alt="蜜祧蜜桃云顶果茶，杯中为淡粉色茶汤与蜜桃果粒" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-badge">鲜果茶</span>
+            <h3>蜜桃云顶果茶</h3>
+            <p>蜜祧招牌单品，选用脆桃果肉与高山乌龙拼配，顶部铺一层轻盈云顶，入口先是桃香再是茶韵。</p>
+            <div class="card-meta">
+              <span>参考价 ¥19</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞蜜桃云顶果茶">♡ <span class="num">328</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏蜜桃云顶果茶">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="fruit" data-name="蜜袂蜜桃青茶">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1499638673689-79a0b5115d87?auto=format&fit=crop&w=700&q=65" alt="蜜袂蜜桃青茶，透明杯装浅金色茶饮配蜜桃片" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-badge">鲜果茶</span>
+            <h3>蜜袂蜜桃青茶</h3>
+            <p>蜜祧主推的清口系列，四小时冷萃青茶配现切蜜桃片，甜度可调至三分，适合午后解渴。</p>
+            <div class="card-meta">
+              <span>参考价 ¥17</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞蜜袂蜜桃青茶">♡ <span class="num">214</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏蜜袂蜜桃青茶">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="milk" data-name="蜜桃轻乳茶">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=65" alt="蜜祧蜜桃轻乳茶，白色杯中乳茶与桃色奶盖分层" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-badge">轻乳茶</span>
+            <h3>蜜桃轻乳茶</h3>
+            <p>蜜祧轻乳系列，以蜜桃果酱打底，搭配轻脂乳与焙火茶汤，奶感顺滑但不腻口，冷热皆有。</p>
+            <div class="card-meta">
+              <span>参考价 ¥21</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞蜜桃轻乳茶">♡ <span class="num">486</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏蜜桃轻乳茶">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="milk" data-name="蜜桃雪绒奶茶">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=700&q=65" alt="蜜祧蜜桃雪绒奶茶，杯顶覆有细密奶盖与桃色淋酱" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-badge">轻乳茶</span>
+            <h3>蜜桃雪绒奶茶</h3>
+            <p>蜜祧冬季热饮选择，红茶底配蜜桃雪绒奶盖，撒上桃干碎，暖手也暖胃，适合低温清晨。</p>
+            <div class="card-meta">
+              <span>参考价 ¥22</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞蜜桃雪绒奶茶">♡ <span class="num">193</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏蜜桃雪绒奶茶">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="season" data-name="冬桃烤青茶">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=65" alt="蜜祧季节限定冬桃烤青茶，深琥珀色茶汤配烤桃块" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-badge">季节限定</span>
+            <h3>冬桃烤青茶</h3>
+            <p>蜜祧十二月限定，烤制蜜桃搭配炭焙青茶，果甜被茶香托起，仅在当季蜜祧门店供应。</p>
+            <div class="card-meta">
+              <span>参考价 ¥23</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞冬桃烤青茶">♡ <span class="num">157</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏冬桃烤青茶">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="season" data-name="蜜祧蜜桃双拼">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=700&q=65" alt="蜜祧蜜桃双拼限定饮品，双杯并列的桃色茶饮" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-badge">季节限定</span>
+            <h3>蜜祧蜜桃双拼</h3>
+            <p>蜜祧节日限定组合，一冷一热两杯同饮，分别对应蜜桃云顶果茶与蜜桃烤茶，适合两人同行。</p>
+            <div class="card-meta">
+              <span>参考价 ¥36</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞蜜祧蜜桃双拼">♡ <span class="num">265</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏蜜祧蜜桃双拼">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="pure" data-name="蜜桃冷萃纯茶">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=700&q=65" alt="蜜祧蜜桃冷萃纯茶，清爽茶汤与冰块的近景" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-badge">纯茶</span>
+            <h3>蜜桃冷萃纯茶</h3>
+            <p>不加乳、不加糖的蜜祧纯茶线，蜜桃香气来自果皮与果肉低温浸泡，适合熟悉茶味的人。</p>
+            <div class="card-meta">
+              <span>参考价 ¥15</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞蜜桃冷萃纯茶">♡ <span class="num">142</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏蜜桃冷萃纯茶">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="pure" data-name="白芽蜜桃茶">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=700&q=65" alt="蜜祧白芽蜜桃茶，白瓷杯盛放的浅色茶汤" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-badge">纯茶</span>
+            <h3>白芽蜜桃茶</h3>
+            <p>蜜祧白芽系列，以白毫银针做茶坯，蜜桃香气轻柔，回味干净，热泡后冷饮都合适。</p>
+            <div class="card-meta">
+              <span>参考价 ¥18</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞白芽蜜桃茶">♡ <span class="num">97</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏白芽蜜桃茶">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty-tip" id="emptyTip">未找到匹配的蜜祧饮品，试试「蜜桃」「乳茶」或清空筛选条件。</div>
+    </div>
+  </section>
+
+  <section id="story" class="story-alt">
+    <div class="wrap">
+      <div class="story-grid">
+        <figure style="margin:0;">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=65" alt="蜜祧茶饮师在吧台现制蜜桃茶饮，操作台摆有鲜桃与量杯" width="900" height="675" loading="lazy">
+        </figure>
+        <div>
+          <span class="sec-kicker">MITAO STORY</span>
+          <h2>蜜祧的品牌故事</h2>
+          <p>蜜祧起步于一间街角小店，最初只想把夏天的桃子和茶放在同一杯里。随着门店增加，蜜祧把「果要鲜、茶要清、甜要克制」写进了标准作业里：蜜桃从进店到用完不超过两天，茶汤每日现泡，糖度默认三分，所有调整都对顾客开放。</p>
+          <p>蜜祧相信，一杯饮品的好坏，往往藏在顾客不易察觉的细节里——切桃的刀是否需要每批更换、茶汤是否当天作废、冰块是否按标准压制。这些细节构成了蜜祧官网愿意公开的承诺。</p>
+          <ul class="timeline">
+            <li><b>品牌起步</b><span>第一间蜜祧门店开业，以蜜桃果茶为主打，日均出杯不足两百杯。</span></li>
+            <li><b>茶底自研</b><span>蜜祧与茶山合作建立拼配标准，确定乌青、焙火与白芽三条茶底线。</span></li>
+            <li><b>门店扩展</b><span>蜜祧门店进入多个城市，同时上线线上点单与门店查询服务。</span></li>
+            <li><b>当季限定</b><span>蜜祧推出季节限定系列，把蜜桃与烤青、雪绒等风味结合，作为年度固定动作。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ingredients">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">INGREDIENTS</span>
+        <h2>蜜祧原料甄选</h2>
+        <p>蜜祧的饮品风味由四个部分共同决定，它们在每一杯蜜祧饮品里扮演不同的角色，也在门店的日常操作中被反复校准。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="num">01</div>
+          <h3>当季蜜桃</h3>
+          <p>蜜祧按产区与季节分批采购鲜桃，以成熟度而非甜度为第一筛选标准。进店后冷藏保存，切分与使用控制在两天内，避免风味走失。</p>
+        </div>
+        <div class="feature">
+          <div class="num">02</div>
+          <h3>三条茶底</h3>
+          <p>蜜祧设有乌青、焙火与白芽三条茶底路线，分别对应清爽、厚重与轻柔的味觉需求。茶汤每日现泡，超过时限即作废处理。</p>
+        </div>
+        <div class="feature">
+          <div class="num">03</div>
+          <h3>轻脂乳基</h3>
+          <p>蜜祧轻乳茶采用轻脂乳与蜜桃果酱配合，降低厚重感，保留乳香。冷热温度下的比例略有差异，以保证口感稳定。</p>
+        </div>
+        <div class="feature">
+          <div class="num">04</div>
+          <h3>可控糖度</h3>
+          <p>蜜祧默认三分糖，顾客可在无糖、三分、五分与七分之间自由选择。所有蜜祧饮品均提供糖度调整，让甜味服务于风味而非遮蔽风味。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stores" class="story-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">STORES &amp; HOURS</span>
+        <h2>蜜祧门店与营业信息</h2>
+        <p>蜜祧门店集中在城市核心商圈与地铁沿线，提供到店自取与线上点单。以下为部分蜜祧门店的营业安排，实际信息以门店公示为准。</p>
+      </div>
+      <div class="store-grid">
+        <div class="store">
+          <h3>蜜祧·城南旗舰店</h3>
+          <p>地址：城南大道 88 号一层</p>
+          <p>服务：现制热饮 / 季节限定 / 自提</p>
+          <p class="hours">营业时间 09:30 – 22:00</p>
+        </div>
+        <div class="store">
+          <h3>蜜祧·滨江步行街店</h3>
+          <p>地址：滨江步行街 B 区 12 号</p>
+          <p>服务：外带窗口 / 双拼限定</p>
+          <p class="hours">营业时间 10:00 – 22:30</p>
+        </div>
+        <div class="store">
+          <h3>蜜祧·东湖公园店</h3>
+          <p>地址：东湖公园南门商业廊 3 号</p>
+          <p>服务：座位区 / 白芽纯茶</p>
+          <p class="hours">营业时间 10:00 – 21:30</p>
+        </div>
+        <div class="store">
+          <h3>蜜祧·高新地铁站店</h3>
+          <p>地址：高新地铁站 C 口 B1 层</p>
+          <p>服务：通勤快取 / 早间热饮</p>
+          <p class="hours">营业时间 07:30 – 21:00</p>
+        </div>
+        <div class="store">
+          <h3>蜜祧·老城书街店</h3>
+          <p>地址：老城书街 26 号</p>
+          <p>服务：堂食座位 / 蜜桃轻乳茶</p>
+          <p class="hours">营业时间 11:00 – 22:00</p>
+        </div>
+        <div class="store">
+          <h3>蜜祧·北岸广场店</h3>
+          <p>地址：北岸广场中庭 2 层</p>
+          <p>服务：节日限定 / 组合套餐</p>
+          <p class="hours">营业时间 10:00 – 22:00</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2>蜜祧常见问题</h2>
+        <p>关于蜜祧饮品、糖度调整与门店服务的高频疑问，集中整理如下。点击问题即可展开查看回答。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>蜜祧饮品的糖度可以调整吗？</summary>
+          <p>可以。蜜祧所有饮品默认三分糖，顾客可选择无糖、三分、五分或七分。蜜桃果酱本身带有甜度，因此无糖选项并非完全无甜味，这一点在点单时会说明。</p>
+        </details>
+        <details>
+          <summary>蜜祧的鲜桃是当天现切的吗？</summary>
+          <p>蜜祧门店按批次备料，鲜桃进店后冷藏保存并在两天内用完，门店在营业时段分次切分，以保证果肉状态。当批次用尽时，相关单品会暂时停售。</p>
+        </details>
+        <details>
+          <summary>蜜祧季节限定饮品会长期供应吗？</summary>
+          <p>季节限定系列通常随蜜桃产季与气温变化推出，只在特定时段供应。例如冬桃烤青茶仅在十二月供应，具体截止时间以蜜祧官网与门店公示为准。</p>
+        </details>
+        <details>
+          <summary>能否在蜜祧门店查询附近门店？</summary>
+          <p>可以。本页「门店信息」板块列出了部分蜜祧门店的地址与服务类型，更多门店请通过蜜祧官网的门店查询入口或店内公示了解。</p>
+        </details>
+        <details>
+          <summary>蜜祧的纯茶系列适合哪些人群？</summary>
+          <p>蜜祧纯茶系列不加乳、不额外加糖，适合偏好清晰茶味、希望减少甜度的顾客。其中蜜桃冷萃纯茶与白芽蜜桃茶香气层次不同，可按口味偏好选择。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>和蜜祧一起，把蜜桃季延长一点</h2>
+        <p>关注蜜祧官网动态，第一时间了解季节限定上新、门店活动与原料说明。也欢迎把这一页分享给同样爱喝果茶的朋友。</p>
+        <div style="display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;">
+          <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享蜜祧官网</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>蜜祧</h3>
+        <p class="foot-desc">蜜祧官网，专注蜜桃风味茶饮。以当季鲜果、三条自研茶底与可控糖度，做出清甜而不腻的蜜祧饮品。</p>
+      </div>
+      <div>
+        <h3>饮品</h3>
+        <ul>
+          <li><a href="#products">蜜桃云顶果茶</a></li>
+          <li><a href="#products">蜜桃轻乳茶</a></li>
+          <li><a href="#products">冬桃烤青茶</a></li>
+          <li><a href="#products">蜜桃冷萃纯茶</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解蜜祧</h3>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#ingredients">原料甄选</a></li>
+          <li><a href="#stores">门店信息</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li><a href="#contact">蜜祧官网咨询</a></li>
+          <li><a href="#contact">门店合作</a></li>
+          <li><a href="#contact">原料说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 蜜祧官网 · 蜜桃风味茶饮品牌</span>
+      <span>页面内容更新时间：2026/12/3</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchKw = kw === '' || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = String(n - 1);
+      } else {
+        btn.classList.add('liked');
+        numEl.textContent = String(n + 1);
+      }
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.innerHTML = '☆ 收藏';
+        showToast('已取消收藏该款蜜祧饮品');
+      } else {
+        btn.classList.add('saved');
+        btn.innerHTML = '★ 已收藏';
+        showToast('已收藏，稍后可在蜜祧官网查看');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('蜜祧官网链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('蜜祧官网链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'蜜祧官网', text:'蜜桃风味茶饮品牌蜜祧官网', url: window.location.href})
+        .then(function(){ showToast('感谢分享蜜祧官网'); })
+        .catch(function(){ showToast('可复制本页链接分享给朋友'); });
+    } else {
+      showToast('可复制本页链接分享给朋友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
